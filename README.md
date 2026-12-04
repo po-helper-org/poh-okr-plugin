@@ -1,3 +1,11 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Плагин OKR для DeepSeek Harness (dsh); dsh выключен.
+>
+> **Куда смотреть теперь:**
+> - [poh-widget-okr](https://github.com/po-helper-org/poh-widget-okr) — OKR в Element и сверка с Кортексом
+> - [poh-okr-agent](https://github.com/po-helper-org/poh-okr-agent) — методология OKR (коннектор «OKR» Штаба)
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # poh-okr-plugin
 
 Раздел «Управление целями» для DeepSeek Harness: доска OKR на квартал, планирование
